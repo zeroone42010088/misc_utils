@@ -1,2 +1,3 @@
-c = float(input("°C: "))
-print("°F:", c * 9/5 + 32)
+text = input("Text: ")
+words = text.split()
+print("Words:", len(words), "Unique:", len(set(words)))
