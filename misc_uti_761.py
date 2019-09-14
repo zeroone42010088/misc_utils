@@ -1,2 +1,3 @@
-import random, string
-print('Generated password:', ''.join(random.choices(string.ascii_letters + string.digits, k=12)))
+a = float(input("Number: "))
+p = float(input("Percent: "))
+print("Result:", a * p / 100)
