@@ -1,3 +1,2 @@
-a = float(input("Number: "))
-p = float(input("Percent: "))
-print("Result:", a * p / 100)
+c = float(input("°C: "))
+print("°F:", c * 9/5 + 32)
