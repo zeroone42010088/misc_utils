@@ -1,3 +1,3 @@
-a = float(input("Number: "))
-p = float(input("Percent: "))
-print("Result:", a * p / 100)
+text = input("Text: ")
+words = text.split()
+print("Words:", len(words), "Unique:", len(set(words)))
